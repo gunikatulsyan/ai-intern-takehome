@@ -48,8 +48,8 @@ The API client also supports offline execution through fallback documents.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd ai_intern_takehome
+git clone https://github.com/gunikatulsyan/ai-intern-takehome.git
+cd ai-intern-takehome
 ```
 
 ### 2. Create a virtual environment
