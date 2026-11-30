@@ -210,7 +210,7 @@ git init
 git add .
 git commit -m "Complete AI intern take-home assignment"
 git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
+git remote add origin https://github.com/gunikatulsyan/ai-intern-takehome.git
 git push -u origin main
 ```
 
